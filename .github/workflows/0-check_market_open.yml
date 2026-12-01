@@ -3,9 +3,9 @@ name: Check Market Open
 on:
   workflow_dispatch:
 
-  schedule:
+  #schedule:
   # EDT (Mar-Nov)
-  - cron: "13 06 * * 1-5"
+  #- cron: "13 06 * * 1-5"
   
 
   # EST (Nov-Mar)
