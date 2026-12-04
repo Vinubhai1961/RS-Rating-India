@@ -1,9 +1,9 @@
 // Auto-generated RS Rating thresholds - do not edit manually
-// Last updated: 2026-12-03 11:43 UTC
-ind98 = input.float(337.42, "INDIA 98th → RS ≥", group="INDIA Thresholds")
-ind89 = input.float(255.16, "INDIA 89th → RS ≥", group="INDIA Thresholds")
-ind69 = input.float(171.25, "INDIA 69th → RS ≥", group="INDIA Thresholds")
-ind49 = input.float(140.73, "INDIA 49th → RS ≥", group="INDIA Thresholds")
-ind29 = input.float(127.22, "INDIA 29th → RS ≥", group="INDIA Thresholds")
-ind09 = input.float(119.58, "INDIA 9th  → RS ≥", group="INDIA Thresholds")
-ind01 = input.float(112.90, "INDIA 1st  → RS ≥", group="INDIA Thresholds")
+// Last updated: 2026-12-04 11:45 UTC
+ind98 = input.float(327.52, "INDIA 98th → RS ≥", group="INDIA Thresholds")
+ind89 = input.float(242.58, "INDIA 89th → RS ≥", group="INDIA Thresholds")
+ind69 = input.float(171.27, "INDIA 69th → RS ≥", group="INDIA Thresholds")
+ind49 = input.float(140.20, "INDIA 49th → RS ≥", group="INDIA Thresholds")
+ind29 = input.float(126.81, "INDIA 29th → RS ≥", group="INDIA Thresholds")
+ind09 = input.float(118.97, "INDIA 9th  → RS ≥", group="INDIA Thresholds")
+ind01 = input.float(111.78, "INDIA 1st  → RS ≥", group="INDIA Thresholds")
