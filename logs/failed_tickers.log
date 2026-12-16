@@ -5615,3 +5615,37 @@ Sectors generated                : 21
 Industry leader rows             : 544
 ======================================================
 
+2026-12-16 11:40:07,781 - Starting NSE India RS calculation
+2026-12-16 11:40:07,782 - Missing RS debug log: logs/debug_rs/Missing_RS.log
+2026-12-16 11:40:07,786 - Found 3724 symbols in tmp/arctic_db
+2026-12-16 11:40:07,815 - Metadata loaded: 3,753 tickers
+2026-12-16 11:40:07,816 - Starting RS calculation for 3724 tickers vs ^CRSLDX
+2026-12-16 11:40:45,387 - Prev_Close missing: 3 | SMA20 missing: 3
+2026-12-16 11:40:45,457 - Latest market date (NSE): 2026-12-16
+2026-12-16 11:40:45,480 - NSE trading days used: 20261210T, 20261211T, 20261214T, 20261215T, 20261216T
+2026-12-16 11:40:45,480 - RSRATING.csv (NSE) generated → RS_Data/RSRATING.csv
+2026-12-16 11:40:45,482 - NSE RS calculation completed. 3723 tickers, 3720 with valid RS.
+2026-12-16 11:40:45,483 - 
+================ DATA QUALITY SUMMARY ================
+Total ArcticDB symbols processed : 3,723
+Rows in rs_stocks.csv            : 3,723
+Valid RS                         : 3,720
+Missing RS                       : 3
+Missing 1M_RS                    : 2
+Missing 3M_RS                    : 99
+Missing 6M_RS                    : 369
+Missing ATR                      : 3
+Missing ADR                      : 3
+Missing SMA20                    : 3
+Missing SMA50                    : 45
+Missing Prev_Close               : 3
+Missing SMA200                   : 454
+Missing RVOL                     : 9
+Strong Starts (SS = True)        : 449
+Short history <252 days          : 516
+Exceptions                       : 3
+Industries generated             : 123
+Sectors generated                : 21
+Industry leader rows             : 545
+======================================================
+
