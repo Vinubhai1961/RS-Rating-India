@@ -3336,3 +3336,13 @@
 2026-12-21 11:36:47,253 [INFO] Loaded 745 tickers from ticker_price_part_4.json
 2026-12-21 11:36:47,300 [INFO] Merged data saved to data/ticker_price.json with 3753 entries
 2026-12-21 11:36:47,301 [INFO] Price merge completed. Elapsed time: 0.1s
+2026-12-22 11:37:04,675 [INFO] Starting price merge process at 11:37 AM EDT on Tuesday, December 22, 2026
+2026-12-22 11:37:04,675 [INFO] Searching for ticker_price_part_*.json files in data
+2026-12-22 11:37:04,675 [INFO] Found 5 part files to merge: ['ticker_price_part_0.json', 'ticker_price_part_1.json', 'ticker_price_part_2.json', 'ticker_price_part_3.json', 'ticker_price_part_4.json']
+2026-12-22 11:37:04,678 [INFO] Loaded 750 tickers from ticker_price_part_0.json
+2026-12-22 11:37:04,683 [INFO] Loaded 756 tickers from ticker_price_part_1.json
+2026-12-22 11:37:04,689 [INFO] Loaded 765 tickers from ticker_price_part_2.json
+2026-12-22 11:37:04,694 [INFO] Loaded 737 tickers from ticker_price_part_3.json
+2026-12-22 11:37:04,700 [INFO] Loaded 745 tickers from ticker_price_part_4.json
+2026-12-22 11:37:04,747 [INFO] Merged data saved to data/ticker_price.json with 3753 entries
+2026-12-22 11:37:04,749 [INFO] Price merge completed. Elapsed time: 0.1s
